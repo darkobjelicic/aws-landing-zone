@@ -25,6 +25,8 @@ locals {
     "organizations:ListTagsForResource",
     "organizations:ListDelegatedAdministrators",
     "organizations:ListDelegatedServicesForAccount",
+    "organizations:ListParents",
+    "organizations:ListAWSServiceAccessForOrganization",
   ]
 
   organizations_write_actions = [
@@ -44,7 +46,7 @@ locals {
   ]
 
   sso_identitystore_read_actions = [
-    "sso-admin:ListInstances",
+    "sso:ListInstances",
     "sso-admin:DescribePermissionSet",
     "sso-admin:ListAccountAssignments",
     "sso-admin:DescribeAccountAssignmentCreationStatus",

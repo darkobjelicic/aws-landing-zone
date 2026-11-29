@@ -34,6 +34,7 @@ jobs:
         with:
           scan-type: config
           scan-ref: ${{ inputs.working-directory }}
+          trivyignores: ${{ inputs.working-directory }}/.trivyignore
           version: v0.76.1
           exit-code: 1
 
