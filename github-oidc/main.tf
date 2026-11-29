@@ -47,6 +47,7 @@ locals {
 
   sso_identitystore_read_actions = [
     "sso:ListInstances",
+    "sso:ListPermissionSets",
     "sso-admin:DescribePermissionSet",
     "sso-admin:ListAccountAssignments",
     "sso-admin:DescribeAccountAssignmentCreationStatus",
