@@ -23,6 +23,10 @@ locals {
     "organizations:ListPoliciesForTarget",
     "organizations:ListTargetsForPolicy",
     "organizations:ListTagsForResource",
+    "organizations:ListDelegatedAdministrators",
+    "organizations:ListDelegatedServicesForAccount",
+    "organizations:ListParents",
+    "organizations:ListAWSServiceAccessForOrganization",
   ]
 
   organizations_write_actions = [
@@ -37,20 +41,25 @@ locals {
     "organizations:TagResource",
     "organizations:UntagResource",
     "organizations:MoveAccount",
+    "organizations:RegisterDelegatedAdministrator",
+    "organizations:DeregisterDelegatedAdministrator",
   ]
 
   sso_identitystore_read_actions = [
-    "sso-admin:ListInstances",
-    "sso-admin:DescribePermissionSet",
-    "sso-admin:ListAccountAssignments",
-    "sso-admin:DescribeAccountAssignmentCreationStatus",
+    "sso:ListInstances",
+    "sso:ListPermissionSets",
+    "sso:DescribePermissionSet",
+    "sso:ListTagsForResource",
+    "sso:ListAccountAssignments",
+    "sso:DescribeAccountAssignmentCreationStatus",
+    "sso:DescribeAccountAssignmentDeletionStatus",
     "identitystore:DescribeGroup",
     "identitystore:GetGroupId",
     "identitystore:ListGroups",
   ]
 
   sso_identitystore_write_actions = [
-    "sso-admin:CreateAccountAssignment",
-    "sso-admin:DeleteAccountAssignment",
+    "sso:CreateAccountAssignment",
+    "sso:DeleteAccountAssignment",
   ]
 }

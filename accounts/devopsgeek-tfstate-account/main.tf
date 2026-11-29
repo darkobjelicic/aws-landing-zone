@@ -2,9 +2,10 @@ data "terraform_remote_state" "organization" {
   backend = "s3"
 
   config = {
-    bucket = "devopsgeek-tfstate-942893240157"
-    key    = "landing-zone/organization/terraform.tfstate"
-    region = "eu-central-1"
+    bucket  = "devopsgeek-tfstate-942893240157"
+    key     = "landing-zone/organization/terraform.tfstate"
+    region  = "eu-central-1"
+    profile = "devopsgeek-admin"
   }
 }
 

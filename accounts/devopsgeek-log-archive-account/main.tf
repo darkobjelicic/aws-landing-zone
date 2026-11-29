@@ -14,5 +14,5 @@ module "this" {
   account_name  = "devopsgeek-log-archive"
   account_email = "darko.bjelicic99+devopsgeeklogarchive@gmail.com"
   parent_id     = data.terraform_remote_state.organization.outputs.security_ou_id
-  tags = { Purpose = "Centralized log archive for aws-kubeadm-platform VPC Flow Logs" }
+  tags          = { Purpose = "Centralized log archive for aws-kubeadm-platform VPC Flow Logs" }
 }
