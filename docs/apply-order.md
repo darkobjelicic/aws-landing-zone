@@ -1,6 +1,6 @@
 # Apply Order
 
-Each directory under `organization/` and `accounts/*` is an independent Terraform root with its own local state. Nothing enforces apply order automatically across them - follow this sequence.
+Each directory under `organization/` and `accounts/*` is an independent Terraform root with its own remote state in the shared S3 bucket (see `docs/remote-state-migration.md`) - except `devopsgeek-tfstate-account/`, which stays local forever (it creates the bucket itself). Nothing enforces apply order automatically across them - follow this sequence.
 
 ## Order
 

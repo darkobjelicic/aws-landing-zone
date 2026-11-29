@@ -23,6 +23,8 @@ locals {
     "organizations:ListPoliciesForTarget",
     "organizations:ListTargetsForPolicy",
     "organizations:ListTagsForResource",
+    "organizations:ListDelegatedAdministrators",
+    "organizations:ListDelegatedServicesForAccount",
   ]
 
   organizations_write_actions = [
@@ -37,6 +39,8 @@ locals {
     "organizations:TagResource",
     "organizations:UntagResource",
     "organizations:MoveAccount",
+    "organizations:RegisterDelegatedAdministrator",
+    "organizations:DeregisterDelegatedAdministrator",
   ]
 
   sso_identitystore_read_actions = [

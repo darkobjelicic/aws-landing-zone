@@ -1,0 +1,20 @@
+name: devopsgeek-log-archive-account
+
+on:
+  pull_request:
+    branches: [main]
+    paths: ["accounts/devopsgeek-log-archive-account/**"]
+  push:
+    branches: [main]
+    paths: ["accounts/devopsgeek-log-archive-account/**"]
+
+permissions:
+  id-token: write
+  contents: read
+  pull-requests: write
+
+jobs:
+  terraform:
+    uses: ./.github/workflows/terraform.yml
+    with:
+      working-directory: accounts/devopsgeek-log-archive-account
