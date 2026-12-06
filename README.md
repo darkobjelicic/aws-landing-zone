@@ -30,6 +30,7 @@ Every account gets, via `modules/account-baseline`: S3 account-level public acce
 - `modules/account-baseline/` - reusable: applies baseline settings inside one account (needs an `aws.target` provider assumed into that account).
 - `accounts/<name>-account/` - one per account, calls `modules/aws-account`.
 - `accounts/<name>-baseline/` - one per account, calls `modules/account-baseline`. Separate from `*-account` because Terraform can't configure a provider that depends on a resource created in the same apply - see [docs/apply-order.md](docs/apply-order.md).
+- `identity-center/` - IAM Identity Center permission sets. Currently just `SSMNodeAccess`, see [docs/ssm-node-access.md](docs/ssm-node-access.md).
 
 ## Docs
 
@@ -39,3 +40,4 @@ Every account gets, via `modules/account-baseline`: S3 account-level public acce
 - [docs/using-the-state-bucket.md](docs/using-the-state-bucket.md) - shared state bucket conventions, for this and future projects
 - [docs/state-recovery.md](docs/state-recovery.md) - recovering from a lost state file
 - [docs/remote-state-migration.md](docs/remote-state-migration.md) - migrating each root from local state to the shared S3 backend, and wiring up CI
+- [docs/ssm-node-access.md](docs/ssm-node-access.md) - using the `SSMNodeAccess` permission set instead of AdministratorAccess for routine node access
