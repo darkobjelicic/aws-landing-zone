@@ -53,12 +53,22 @@ locals {
     "sso:ListAccountAssignments",
     "sso:DescribeAccountAssignmentCreationStatus",
     "sso:DescribeAccountAssignmentDeletionStatus",
+    "sso:GetInlinePolicyForPermissionSet",
+    "sso:DescribePermissionSetProvisioningStatus",
     "identitystore:DescribeGroup",
     "identitystore:GetGroupId",
     "identitystore:ListGroups",
   ]
 
   sso_identitystore_write_actions = [
+    "sso:CreatePermissionSet",
+    "sso:UpdatePermissionSet",
+    "sso:DeletePermissionSet",
+    "sso:ProvisionPermissionSet",
+    "sso:PutInlinePolicyToPermissionSet",
+    "sso:DeleteInlinePolicyFromPermissionSet",
+    "sso:TagResource",
+    "sso:UntagResource",
     "sso:CreateAccountAssignment",
     "sso:DeleteAccountAssignment",
   ]
